@@ -9,5 +9,5 @@ duckdb>=1.0
 openpyxl>=3.1
 xlrd>=2.0.1
 anthropic[mcp]>=0.69
-mcp>=1.2
+mcp>=1.2,<2   # mcp_server/server.py uses FastMCP, which mcp 2.x renamed to MCPServer
 python-dotenv>=1.0
