@@ -41,7 +41,7 @@ Python 3.11 (the version the Docker image uses).
 git clone https://github.com/Mark007-R/AI-Data-Analyst.git
 cd AI-Data-Analyst
 python -m venv .venv
-# Windows: .venv\Scriptsctivate    macOS/Linux: source .venv/bin/activate
+# Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 
 # optional — app degrades gracefully without it
