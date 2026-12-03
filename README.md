@@ -35,9 +35,18 @@ LLM-written summary and the chatbot.
 
 ## Run locally
 
+Python 3.11 (the version the Docker image uses).
+
 ```bash
+git clone https://github.com/Mark007-R/AI-Data-Analyst.git
+cd AI-Data-Analyst
+python -m venv .venv
+# Windows: .venv\Scriptsctivate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-set ANTHROPIC_API_KEY=...              # optional — app degrades gracefully without it
+
+# optional — app degrades gracefully without it
+# Windows (cmd): set ANTHROPIC_API_KEY=...    PowerShell: $env:ANTHROPIC_API_KEY="..."
+# macOS/Linux:   export ANTHROPIC_API_KEY=...
 uvicorn app.main:app --port 7860
 # open http://localhost:7860
 ```
